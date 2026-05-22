@@ -1,0 +1,13 @@
+__pycache__/
+.DS_Store
+raw_data/
+records/
+feature_shards/
+cache/
+*.docx
+*.pdf
+*.pptx
+*.xlsx
+*.zip
+*.tar
+*.tar.gz

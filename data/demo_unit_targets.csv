@@ -1,0 +1,17 @@
+metal,scale,unit_id,layer,period,target_id,horizon,event,split
+lead,HS6,780199,mass,202101,T1_q90_concentration_up,3,0,demo
+lead,HS6,780199,mass,202102,T1_q90_concentration_up,3,0,demo
+lead,HS6,780199,mass,202103,T1_q90_concentration_up,3,0,demo
+lead,HS6,780199,mass,202104,T1_q90_concentration_up,3,1,demo
+lead,HS6,780199,mass,202105,T1_q90_concentration_up,3,0,demo
+lead,HS6,780199,mass,202106,T1_q90_concentration_up,3,1,demo
+lead,HS6,780199,mass,202107,T1_q90_concentration_up,3,0,demo
+lead,HS6,780199,mass,202108,T1_q90_concentration_up,3,1,demo
+copper,HS6,741999,value,202101,T1_q90_reconfiguration_up,3,0,demo
+copper,HS6,741999,value,202102,T1_q90_reconfiguration_up,3,1,demo
+copper,HS6,741999,value,202103,T1_q90_reconfiguration_up,3,0,demo
+copper,HS6,741999,value,202104,T1_q90_reconfiguration_up,3,0,demo
+copper,HS6,741999,value,202105,T1_q90_reconfiguration_up,3,1,demo
+copper,HS6,741999,value,202106,T1_q90_reconfiguration_up,3,0,demo
+copper,HS6,741999,value,202107,T1_q90_reconfiguration_up,3,1,demo
+copper,HS6,741999,value,202108,T1_q90_reconfiguration_up,3,0,demo
